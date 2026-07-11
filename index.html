@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <title>todo2</title>
+    </head>
+
+    <body>
+
+        <input id="searchInput" placeholder="検索" type="search">
+        <br>
+        <input id="input" type="text">
+         <select id="priority">
+
+            <option value="high">高</option>
+            <option value="medium">中</option>
+            <option value="low">低</option>
+
+        </select>
+        <button id="add">追加</button>
+        <button id="all">すべて</button>
+        <button id="completed" >完了のみ</button>
+        <button id="incompleted">未完了のみ</button>
+        <button id="newest">新しい順</button>
+        <button id="oldest">古い順</button>
+        <button id="prioritySort">優先度順</button>
+        <button id="deleteCompleted">完了済みを削除</button>
+        <button id="completeAll">全完了</button>
+        <button id="uncompleteAll">全未完了</button>
+
+         <ul id="list"></ul>
+         <p>表示</p>
+         <p id="taskCount"></p>
+         <script type="module" src="main.js"></script>
+    </body>
